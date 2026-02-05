@@ -1,0 +1,7 @@
+ID;Position;Actions
+P1;(0, 0); S S S S S S S S E E E S Vider
+D1;(0, 8); S S S S O O O O S S S S S Vider S S S S O O O O S S S S S S Remplir
+D2;(0, 9); S S S S S S S S E E E E E S Vider S S S S S S S S S S E E E E E Remplir
+D3;(0, 10);E E E E E S S S S S S S S S S Vider S E E E E S S S S S S S S S S Remplir
+P2;(0, 19); S S S S S S S S O O O O S Vider
+P3;(9, 9); O O O O O O Vider

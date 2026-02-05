@@ -1,0 +1,4 @@
+ID;Position;Actions
+D1;(3, 3);O O O O S S S Vider E E Remplir O Vider E Remplir O Vider E Remplir S O Vider E N Remplir S O O Vider E E E Remplir O O O Vider E E E Remplir O O O Vider E E E Remplir O O O Vider E E E Remplir O O O Vider E E E Remplir O O O Vider
+R1;(6, 5);N N Vider O O O Remplir E E Vider S S S O Remplir N N N N N N N N O O O S S S S S S O Vider N E Remplir
+P1;(4, 7);S S S Vider N N N N N N O O O O O O S S S S S Vider S Vider O Vider

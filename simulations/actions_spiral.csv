@@ -1,0 +1,4 @@
+ID;Position;Actions
+R1;(8, 3);E E S S Vider E E E E E Remplir
+C1;(48, 25);N N N O O O O Remplir 
+P1;(48, 44); N Vider N S S E N Remplir N N N N

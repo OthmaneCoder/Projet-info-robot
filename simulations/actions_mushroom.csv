@@ -1,0 +1,5 @@
+ID;Position;Actions
+R1;(7, 8); O O O O O O E E E E E S S S E S S S S S O S S O O O O O O O S Vider
+D1;(7, 9); O O O O O O N N N N N N O O Vider E E E E E E E E S S S S S S S Remplir
+P1;(7, 10);S N E E E E E E E E N N N N N Vider S S S S S S S O O O O O O O
+C1;(7, 11);S O S S S E E E E E E E S S S S S S S S Vider

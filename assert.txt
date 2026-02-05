@@ -1,0 +1,35 @@
+class_robot.py
+
+Dans deplacer(self, carte, direction:str, carte_robot:list):
+ligne 42
+assert direction in ['N', 'E', 'S', 'O'], "direction doit être 'N', 'E', 'S' ou 'O'"
+
+#---
+
+class_simulation.py
+
+Dans tableau_actions(self) -> list:
+ligne 33
+assert len(robot) == 3, f"Format incorrect pour la ligne d'action : {robot}"
+
+
+Dans simulate_next_step(self, tab_actions: list, tab_simulations: list, tab_robot: list) -> tuple:
+ligne 96 
+assert (0 <= x < len(tab_robot) and 0 <= y < len(tab_robot[0])), f"Position {position} en dehors de la carte."
+
+ligne 110
+assert robot, f"Le robot {n_id} n'a pas été trouvé en position {position}."
+
+#---
+
+class_game.py
+
+Dans def tour_par_tour(self, carte, tab_action:list, tab_robot:list, cpt:int) -> tuple:
+
+ligne 12
+assert 0 <= x < len(tab_robot) and 0 <= y < len(tab_robot[0]), f"Position {position} est en dehors de la carte"
+
+ligne 18
+assert robot, f"Robot n'est pas trouvé en position {position}."
+
+
